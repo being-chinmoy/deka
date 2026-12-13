@@ -4,193 +4,582 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chinmoy Deka | Portfolio</title>
+    <meta name="description"
+        content="Chinmoy Deka — Technical Project & Program Management, Business Analysis, Digital Transformation, and Stakeholder Management.">
+    <title>Chinmoy Deka</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 </head>
 
 <body>
-    <nav>
-        <div class="nav-container">
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="#top" class="brand">Chinmoy Deka</a>
+            <div class="nav-right">
+                <nav aria-label="Primary">
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#education" class="nav-link">Education</a></li>
+                        <li><a href="blog.html" class="nav-link">Writing</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+                        <span id="theme-icon">&#9790;</span>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span>&#9776;</span>
+                    </button>
+                </div>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#resume" class="nav-link">Resume</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <p class="lead-text">I am a data analyst with expertise in Power BI, Python, and Tableau.</p>
-                <p>Dynamic professional with a solid foundation in research, management, and technology from Indian
-                    Institutes of Management (IIM) and National Institutes of Technology (NIT). I have built a strong
-                    foundation in research, management, and technology.</p>
-                <p>A strategic communication and research professional with a proven track record of success in driving
-                    business growth. My career has been marked by successful contributions in various capacities,
-                    including project management, Data Analysis, ERP management, client relations, application
-                    deployment, user training, and consulting.</p>
-                <p>Fuelling innovation through the fusion of technology and research, I am a dynamic catalyst driving
-                    transformative change at the crossroads of engineering and governance.</p>
         </div>
-        </div>
-        </section>
+    </header>
 
-        <section id="skills" class="section">
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
             <div class="container">
-                <h2 class="section-title">Technical Expertise</h2>
-                <div class="chart-container">
-                    <canvas id="skills-chart"></canvas>
-                </div>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>Data Analysis</h3>
-                        <p>Python, Pandas, SQL, Excel</p>
+                <div class="hero-grid">
+                    <div>
+                        <p class="eyebrow">Technical Program Management &middot; Business Analysis &middot; Digital
+                            Transformation &middot; Stakeholder Management</p>
+                        <h1>Chinmoy Deka</h1>
+                        <p class="hero-lead">
+                            Technology and programme management professional with 8+ years of experience spanning
+                            digital
+                            transformation, business analysis, enterprise application implementation, and government
+                            programme delivery. Experienced in requirements discovery, process re-engineering, SRS/FRD,
+                            stakeholder management, UAT, implementation coordination, performance monitoring, and
+                            cross-functional team leadership. B.Tech in Computer Science from NIT Silchar with an MBA
+                            from IIM Visakhapatnam and Public Policy &amp; Management qualification from IIM Lucknow.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#experience" class="btn btn-primary">
+                                Explore My Work &darr;
+                            </a>
+                            <a href="mailto:sghost744@gmail.com" class="btn btn-secondary">
+                                Email me
+                            </a>
+                            <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" rel="noopener"
+                                class="btn btn-ghost">
+                                LinkedIn &nearr;
+                            </a>
+                        </div>
                     </div>
-                    <div class="skill-card">
-                        <h3>Visualization</h3>
-                        <p>Tableau, PowerBI, Matplotlib</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Machine Learning</h3>
-                        <p>Scikit-learn, TensorFlow, Keras</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Web Dev</h3>
-                        <p>HTML5, CSS3, JavaScript</p>
+                    <div class="hero-photo-wrap">
+                        <img src="photos/myphoto.jpg" alt="Chinmoy Deka" class="hero-photo">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="resume" class="section">
+        <!-- Key Highlights -->
+        <section class="highlights" aria-label="Career Highlights">
             <div class="container">
-                <h2 class="section-title">Resume</h2>
-                <div class="resume-grid">
-                    <div class="resume-item">
-                        <h3>Education</h3>
-                        <ul>
-                            <li><strong>MBA</strong> - IIM Visakhapatnam</li>
-                            <li><strong>B.Tech</strong> - NIT Silchar</li>
-                        </ul>
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <span class="highlight-value">8+ Years</span>
+                        <span class="highlight-label">Digital transformation, BA &amp; programme delivery</span>
                     </div>
-                    <div class="resume-item">
-                        <h3>Core Competencies</h3>
-                        <ul>
-                            <li>Project Management & Support</li>
-                            <li>Business Development</li>
-                            <li>Cross-functional Leadership</li>
-                            <li>Data Analysis</li>
-                            <li>Relationship Management</li>
-                            <li>Resource Optimization & Planning</li>
-                            <li>Capacity Building</li>
-                        </ul>
+                    <div class="highlight-item">
+                        <span class="highlight-value">30</span>
+                        <span class="highlight-label">District Udyam Mitras managed under RAMP</span>
                     </div>
-                    <div class="resume-item">
-                        <h3>Experience</h3>
-                        <ul>
-                            <li>IT Specialist</li>
-                            <li>Consultant in Skill Development</li>
-                        </ul>
+                    <div class="highlight-item">
+                        <span class="highlight-value">&#8377;80L+</span>
+                        <span class="highlight-label">CSR &amp; institutional partnerships mobilized</span>
                     </div>
-                </div>
-                <div class="text-center mt-4">
-                    <a href="resume.pdf" target="_blank" class="btn btn-secondary">Download Full Resume</a>
+                    <div class="highlight-item">
+                        <span class="highlight-value">Top 10</span>
+                        <span class="highlight-label">Aspirational District national ranking, Barpeta</span>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Experience</h2>
+                    <span class="section-index">01</span>
+                </div>
+
+                <div class="experience-list">
+                    <!-- Role 1 -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Mar 2025 &ndash; Present</span>
+                            <span class="exp-org">Arohan Inclusive Pvt Ltd<br>Department of Industries, GoAP</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>Consultant</h3>
+                            <div class="exp-tags">
+                                <span class="tag">Business Analysis</span>
+                                <span class="tag">Process Re-engineering</span>
+                                <span class="tag">Requirement Discovery</span>
+                                <span class="tag">Program Implementation</span>
+                            </div>
+                            <p class="exp-subsection-title">Initiatives &amp; Achievements</p>
+                            <ul class="exp-points">
+                                <li>Institutionalized monitoring &amp; reporting systems, improving governance across
+                                    multiple districts.</li>
+                                <li>Strengthened collaboration between departmental leadership, district administrations,
+                                    field teams, and implementation partners, improving programme execution and
+                                    stakeholder engagement.</li>
+                                <li>Contributed to the Department&rsquo;s digital governance agenda through deployment
+                                    of integrated technology-enabled systems improving operational efficiency and
+                                    accountability.</li>
+                                <li>Led high-priority project transition from a competitor, enhancing client trust,
+                                    securing strategic repeat business, and implementing process improvements to boost
+                                    efficiency and client satisfaction.</li>
+                            </ul>
+                            <button class="exp-toggle" type="button" aria-expanded="false">View roles &amp;
+                                responsibilities &darr;</button>
+                            <div class="exp-details">
+                                <p class="exp-subsection-title">Roles &amp; Responsibilities</p>
+                                <ul class="exp-points">
+                                    <li>Led end-to-end business and technology requirements for an MIS-cum-Single Window
+                                        digital platform, translating departmental workflows into functional
+                                        specifications and coordinating stakeholders through requirement validation,
+                                        development, UAT, and implementation.</li>
+                                    <li>Conducted requirement analysis, SRS/FRD development/review, stakeholder
+                                        consultations, and digital governance platforms for Industries Dept. while
+                                        driving process re-engineering and programme implementation under RAMP.</li>
+                                    <li>Conducted business process re-engineering (as-is/to-be) for programme delivery
+                                        under the Raising and Accelerating MSME Performance (RAMP) Programme, aligning
+                                        departmental processes and workflows with state objectives.</li>
+                                    <li>Managed a geographically dispersed team of 30 Udyam Mitras across multiple
+                                        districts; designed performance management frameworks, reporting systems, and
+                                        KPIs based on stakeholder and process requirements.</li>
+                                    <li>Led requirement-driven monitoring &amp; evaluation through data-driven reviews,
+                                        field assessments, progress tracking mechanisms, and analytical reporting.</li>
+                                    <li>Oversaw end-to-end procurement processes as an authorized GeM Buyer, managing
+                                        vendor engagement, bid evaluation, compliance verification, and procurement
+                                        planning in accordance with government regulations.</li>
+                                    <li>Drafted and reviewed Work Orders, Letters of Award (LoA), Letters of Intent
+                                        (LoI), implementation agreements, and contractual documents ensuring regulatory
+                                        compliance and programme governance.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Apr 2024 &ndash; Mar 2025</span>
+                            <span class="exp-org">Netcreativemind<br>Commissioner Office for SDE/Industries/TC,
+                                GoAP</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>IT Specialist, Consultant</h3>
+                            <div class="exp-tags">
+                                <span class="tag">Business Process Analysis</span>
+                                <span class="tag">Requirement Consultation</span>
+                                <span class="tag">Skill Development Planning</span>
+                            </div>
+                            <p class="exp-subsection-title">Initiatives &amp; Achievements</p>
+                            <ul class="exp-points">
+                                <li>Successfully operationalized Arunachal Pradesh&rsquo;s first online ITI admission
+                                    ecosystem via the State Skill Portal, transforming service delivery and
+                                    strengthening transparency.</li>
+                                <li>Mobilized CSR and institutional partnerships exceeding &#8377;80 lakh through
+                                    strategic engagement with PSUs (including NHPC, Toyota, and EDII).</li>
+                                <li>Strengthened institutional governance through modernization of service rules,
+                                    recruitment regulations, and operational guidelines.</li>
+                                <li>Led strategic planning that aligned district-level skill development interventions
+                                    with broader state priorities.</li>
+                            </ul>
+                            <button class="exp-toggle" type="button" aria-expanded="false">View roles &amp;
+                                responsibilities &darr;</button>
+                            <div class="exp-details">
+                                <p class="exp-subsection-title">Roles &amp; Responsibilities</p>
+                                <ul class="exp-points">
+                                    <li>Led business process analysis and requirement discovery for the State Skill
+                                        Portal, converting policy objectives into functional specifications and enabling
+                                        the first online ITI admission in Arunachal Pradesh.</li>
+                                    <li>Conducted business process re-engineering and stakeholder consultations to
+                                        redesign service rules, recruitment regulations, and institutional governance
+                                        frameworks.</li>
+                                    <li>Led preparation and revision of CMYKY scheme guidelines, implementation
+                                        frameworks, and operational procedures.</li>
+                                    <li>Facilitated strategic partnerships and collaborations with NHPC, Toyota, EDII,
+                                        and other organizations to mobilize resources and strengthen capacity-building
+                                        initiatives.</li>
+                                    <li>Directed preparation of State Skill Development Plans and District Skill
+                                        Development Plans through stakeholder consultations, labour market assessments,
+                                        workforce analysis, and policy research.</li>
+                                    <li>Supported planning and budgeting processes for establishment of new ITIs,
+                                        including project proposals, procurement plans, infrastructure requirements,
+                                        and implementation roadmaps.</li>
+                                    <li>Designed and coordinated SEE Trinity Action Plan targeting over 25,000
+                                        beneficiaries by integrating multi-stakeholder efforts and convergence-based
+                                        programme delivery mechanisms.</li>
+                                    <li>Led end-to-end requirement analysis for the Skills Department website, including
+                                        SRS/FRD preparation and review, UAT coordination, issue resolution, Go-Live, and
+                                        post-deployment stabilization.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 3 -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Oct 2021 &ndash; Oct 2023</span>
+                            <span class="exp-org">MSDE<br>DC&rsquo;s Office, Barpeta, Assam</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>Mahatma Gandhi National Fellow</h3>
+                            <div class="exp-tags">
+                                <span class="tag">Public Policy</span>
+                                <span class="tag">District Skill Planning</span>
+                                <span class="tag">Government Program Execution</span>
+                            </div>
+                            <p class="exp-subsection-title">Initiatives &amp; Achievements</p>
+                            <ul class="exp-points">
+                                <li>Contributed significantly to elevating Barpeta District into the Top 10 nationally
+                                    under Aspirational District Programme rankings through data-driven planning and
+                                    coordinated implementation support.</li>
+                                <li>Developed workforce development strategies aligned with district economic priorities
+                                    and employment generation.</li>
+                                <li>Supported sustainable development of traditional Bell Metal artisan communities
+                                    through institutional and ecosystem strengthening interventions under the GURU
+                                    Scheme.</li>
+                            </ul>
+                            <button class="exp-toggle" type="button" aria-expanded="false">View roles &amp;
+                                responsibilities &darr;</button>
+                            <div class="exp-details">
+                                <p class="exp-subsection-title">Roles &amp; Responsibilities</p>
+                                <ul class="exp-points">
+                                    <li>Worked alongside District Administration and senior government officials to
+                                        support implementation of national skill development, livelihood, and
+                                        employment generation initiatives.</li>
+                                    <li>Led monitoring and evaluation support for Aspirational District Programme
+                                        indicators, facilitating evidence-based planning, performance reviews, and
+                                        strategic interventions.</li>
+                                    <li>Served as a catalyst for collaboration among government departments, training
+                                        institutions, industry stakeholders, and community organizations.</li>
+                                    <li>Directed preparation of District Skill Development Plans through workforce
+                                        assessments, economic analysis, stakeholder consultations, and sectoral
+                                        opportunity mapping.</li>
+                                    <li>Coordinated pilot implementation of the Optical Fiber Technology initiative
+                                        through engagement with ministry officials, technical experts, educational
+                                        institutions, and local stakeholders.</li>
+                                    <li>Conducted field assessments, implementation reviews, beneficiary consultations,
+                                        and programme evaluations to recommend policy and operational interventions.</li>
+                                    <li>Supported preservation and modernization of traditional Bell Metal artisan
+                                        ecosystems through livelihood enhancement initiatives, stakeholder engagement,
+                                        and curriculum development under the GURU Scheme.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 4 -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Nov 2019 &ndash; Oct 2021</span>
+                            <span class="exp-org">The Goal Story</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>Analyst</h3>
+                            <div class="exp-tags">
+                                <span class="tag">Sports Media</span>
+                                <span class="tag">Data Analysis</span>
+                                <span class="tag">Research</span>
+                                <span class="tag">Reporting</span>
+                            </div>
+                            <p class="exp-subsection-title">Initiatives &amp; Achievements</p>
+                            <ul class="exp-points">
+                                <li>Developed football-focused analytical content covering player performance,
+                                    transfers, and match analysis for digital audiences.</li>
+                                <li>Supported data-driven reporting, visual presentation of football insights, and
+                                    research covering Indian football (domestic leagues and clubs) within a startup
+                                    environment.</li>
+                            </ul>
+                            <button class="exp-toggle" type="button" aria-expanded="false">View roles &amp;
+                                responsibilities &darr;</button>
+                            <div class="exp-details">
+                                <p class="exp-subsection-title">Roles &amp; Responsibilities</p>
+                                <ul class="exp-points">
+                                    <li>Analysed football data, match statistics, and player performance to support
+                                        content development.</li>
+                                    <li>Conducted research on player transfers, team performance, formations, fixtures,
+                                        and league trends.</li>
+                                    <li>Prepared analytical reports and structured insights based on football data and
+                                        match information.</li>
+                                    <li>Supported development of data-driven digital content through research, analysis,
+                                        and visualization.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 5 -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Apr 2018 &ndash; Oct 2019</span>
+                            <span class="exp-org">MasterSoft Pvt Ltd<br>NIT Mizoram</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>Customer Success Executive (ADE)</h3>
+                            <div class="exp-tags">
+                                <span class="tag">ERP Implementation</span>
+                                <span class="tag">Client Support</span>
+                                <span class="tag">User Training &amp; Process Optimization</span>
+                            </div>
+                            <p class="exp-subsection-title">Initiatives &amp; Achievements</p>
+                            <ul class="exp-points">
+                                <li>Improved ERP operational efficiency and institutional workflow management through
+                                    process optimization.</li>
+                                <li>Enhanced user adoption and system utilization through structured training and
+                                    technical support.</li>
+                                <li>Strengthened client engagement through requirement analysis and responsive issue
+                                    resolution.</li>
+                            </ul>
+                            <button class="exp-toggle" type="button" aria-expanded="false">View roles &amp;
+                                responsibilities &darr;</button>
+                            <div class="exp-details">
+                                <p class="exp-subsection-title">Roles &amp; Responsibilities</p>
+                                <ul class="exp-points">
+                                    <li>Led implementation and post-deployment support of ERP solutions for
+                                        institutional stakeholders, aligning technology solutions with organizational
+                                        objectives.</li>
+                                    <li>Acted as the primary liaison between institutional leadership, end users, and
+                                        technical teams, translating business requirements into functional
+                                        specifications and implementation plans.</li>
+                                    <li>Facilitated stakeholder consultations, requirement-gathering workshops, and user
+                                        acceptance activities to ensure successful system adoption.</li>
+                                    <li>Delivered structured capacity-building and training programmes for faculty,
+                                        administrative personnel, and end users.</li>
+                                    <li>Coordinated issue resolution and change requests with technical teams and
+                                        institutional stakeholders, ensuring uninterrupted service delivery.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Internship -->
+                    <article class="exp-item">
+                        <div class="exp-meta">
+                            <span class="exp-period">Jun 2016 &ndash; Jul 2016</span>
+                            <span class="exp-org">Indian Oil Corporation Ltd.<br>Guwahati</span>
+                        </div>
+                        <div class="exp-body">
+                            <h3>Trainee (Internship)</h3>
+                            <ul class="exp-points">
+                                <li>Gained practical exposure to large-scale industrial operations, refinery management
+                                    systems, and technology-enabled process monitoring within a highly regulated
+                                    operational environment.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects & Research -->
         <section id="projects" class="section">
             <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-header">
+                    <h2 class="section-title">Projects &amp; Research</h2>
+                    <span class="section-index">02</span>
+                </div>
+
                 <div class="projects-grid">
-                    <div class="project-card">
-                        <img src="photos/project_stock.png" alt="Market Trend Analysis" class="project-img">
-                        <div class="project-content">
-                            <h3>Market Trend Analysis</h3>
-                            <p>Predicting stock movements using historical data and sentiment analysis.</p>
-                            <button class="btn-text view-project-btn" data-project="stock">View Case Study
-                                &rarr;</button>
+                    <article class="card">
+                        <div>
+                            <div class="card-meta">
+                                <span>2026</span>
+                                <span>MSME Governance</span>
+                            </div>
+                            <h3>AI-Enabled ESG Compliance &amp; Reporting Framework for Indian MSMEs</h3>
+                            <ul class="card-points">
+                                <li>Developed a conceptual framework leveraging AI-driven tools to simplify ESG
+                                    compliance, automate reporting, and improve sustainability monitoring.</li>
+                                <li>Proposed mechanisms for automated data collection, compliance monitoring, risk
+                                    identification, sustainability assessment, and report generation.</li>
+                                <li>Identified key ESG compliance and reporting challenges faced by Indian MSMEs.</li>
+                            </ul>
                         </div>
-                    </div>
-                    <div class="project-card">
-                        <img src="photos/project_customer.png" alt="Customer Segmentation" class="project-img">
-                        <div class="project-content">
-                            <h3>Customer Segmentation</h3>
-                            <p>Clustering algorithms to identify key customer personas for targeted marketing.</p>
-                            <button class="btn-text view-project-btn" data-project="customer">View Case Study
-                                &rarr;</button>
+                        <div class="card-footer">
+                            <span class="tag">ESG</span>
+                            <span class="tag">MSMEs</span>
+                            <span class="tag">Automation</span>
                         </div>
-                    </div>
-                    <div class="project-card">
-                        <img src="photos/project_dashboard.png" alt="Interactive Dashboard" class="project-img">
-                        <div class="project-content">
-                            <h3>Interactive Dashboard</h3>
-                            <p>Real-time sales tracking dashboard built with Streamlit and Plotly.</p>
-                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-                            <button type="submit" class="btn btn-primary">Send Message</button>
-                            <div id="form-status" class="form-status"></div>
-                            </form>
+                    </article>
+
+                    <article class="card">
+                        <div>
+                            <div class="card-meta">
+                                <span>2025</span>
+                                <span>Empirical Study</span>
+                            </div>
+                            <h3>Factors Affecting Electric Vehicle (EV) Adoption in India</h3>
+                            <ul class="card-points">
+                                <li>Conducted a research study with 174 respondents across urban, semi-urban, and rural
+                                    India using Structural Equation Modeling (SEM).</li>
+                                <li>Assessed impact of environmental concerns, charging infrastructure, government
+                                    policies, financial considerations, social influence, and awareness.</li>
+                                <li>Found environmental concerns, policies, and awareness as major drivers, while
+                                    financial cost remained a key barrier in non-urban regions.</li>
+                            </ul>
                         </div>
-                    </div>
+                        <div class="card-footer">
+                            <span class="tag">SEM</span>
+                            <span class="tag">Public Policy</span>
+                            <span class="tag">n = 174</span>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div>
+                            <div class="card-meta">
+                                <span>2016</span>
+                                <span>Computer Vision</span>
+                            </div>
+                            <h3>People Movement Tracking</h3>
+                            <ul class="card-points">
+                                <li>Developed video processing and visualization techniques to analyze customer
+                                    movement, foot traffic patterns, and occupancy insights for data-driven space
+                                    management.</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <span class="tag">Video Processing</span>
+                            <span class="tag">Visualization</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <!-- Modals -->
-        <div id="modal-stock" class="modal">
-            <div class="modal-content">
-                <span class="close-modal">&times;</span>
-                <h2>Market Trend Analysis</h2>
-                <img src="photos/project_stock.png" alt="Stock Analysis" class="modal-img">
-                <p><strong>Tech Stack:</strong> Python, Pandas, Scikit-Learn</p>
-                <p>In this project, I analyzed historical stock data to predict future trends. Using sentiment analysis
-                    on
-                    financial news and technical indicators, I built a model that achieved 85% accuracy in predicting
-                    directional movement.</p>
-                <a href="#" class="btn btn-secondary">View on GitHub</a>
+        <!-- Education, Certifications & Leadership -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Education, Certifications &amp; Leadership</h2>
+                    <span class="section-index">03</span>
+                </div>
+
+                <div class="two-col">
+                    <div>
+                        <h3 class="sub-heading">Academic Background</h3>
+                        <div class="edu-list">
+                            <div class="edu-item">
+                                <div>
+                                    <div class="edu-degree">MBA</div>
+                                    <div class="edu-school">Indian Institute of Management, Visakhapatnam</div>
+                                </div>
+                                <span class="edu-year">2026</span>
+                            </div>
+                            <div class="edu-item">
+                                <div>
+                                    <div class="edu-degree">Public Policy &amp; Management</div>
+                                    <div class="edu-school">Indian Institute of Management, Lucknow</div>
+                                </div>
+                                <span class="edu-year">2023</span>
+                            </div>
+                            <div class="edu-item">
+                                <div>
+                                    <div class="edu-degree">B.Tech (CSE)</div>
+                                    <div class="edu-school">National Institute of Technology, Silchar</div>
+                                </div>
+                                <span class="edu-year">2018</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="competency-groups">
+                        <div class="competency-group">
+                            <h3 class="sub-heading">Certification</h3>
+                            <p>
+                                <strong>Google Data Analytics Certification</strong> (2023) &mdash; Expertise in data
+                                cleaning, visualization, analysis, and data-driven decision-making.
+                            </p>
+                        </div>
+                        <div class="competency-group">
+                            <h3 class="sub-heading">Positions of Responsibility</h3>
+                            <p>
+                                <strong>Coordinator, Incandescence &amp; Razzmatazz</strong> &middot; NIT Silchar
+                                (Jul 2014 &ndash; Jun 2016) &mdash; Organized &ldquo;Glitterati&rdquo;, coordinated the
+                                INFRA team for NIT Silchar&rsquo;s annual cultural festival, and managed MARG-DARSHAN
+                                event operations with 500+ participants.
+                            </p>
+                            <p style="margin-top: 0.75rem;">
+                                <strong>General Secretary, Student Union Body</strong> &middot; Helacha High School
+                                (Jan 2010 &ndash; Jan 2011) &mdash; Led student coordination initiatives and managed
+                                institutional and extracurricular activities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box">
+                    <div>
+                        <p class="eyebrow" style="margin-bottom: 0.5rem;">Get in touch</p>
+                        <h2>Let&rsquo;s work together</h2>
+                        <p>
+                            Open to conversations on technical programme management, digital governance, business
+                            analysis, and policy-tech initiatives.
+                        </p>
+                    </div>
+                    <div class="contact-links">
+                        <a href="mailto:sghost744@gmail.com" class="contact-row">
+                            sghost744@gmail.com
+                            <span>Email &nearr;</span>
+                        </a>
+                        <a href="tel:+918638900840" class="contact-row">
+                            +91-8638900840
+                            <span>Phone &nearr;</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" rel="noopener"
+                            class="contact-row">
+                            linkedin.com/in/beingdeka
+                            <span>LinkedIn &nearr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span>&copy; 2026 Chinmoy Deka</span>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://www.facebook.com/IamChinmoyDeka/" target="_blank" rel="noopener">Facebook</a>
+                </div>
             </div>
         </div>
+    </footer>
 
-        <div id="modal-customer" class="modal">
-            <div class="modal-content">
-                <span class="close-modal">&times;</span>
-                <h2>Customer Segmentation</h2>
-                <img src="photos/project_customer.png" alt="Customer Segmentation" class="modal-img">
-                <p><strong>Tech Stack:</strong> Python, K-Means Clustering, Matplotlib</p>
-                <p>I used unsupervised learning to segment a customer dataset into distinct personas. This analysis
-                    helped
-                    the marketing team tailor their campaigns, resulting in a 20% increase in conversion rates.</p>
-                <a href="#" class="btn btn-secondary">View on GitHub</a>
-            </div>
-        </div>
-
-        <div id="modal-dashboard" class="modal">
-            <div class="modal-content">
-                <span class="close-modal">&times;</span>
-                <h2>Interactive Dashboard</h2>
-                <img src="photos/project_dashboard.png" alt="Dashboard" class="modal-img">
-                <p><strong>Tech Stack:</strong> Streamlit, Plotly, SQL</p>
-                <p>A real-time dashboard connected to a SQL database. It visualizes key performance indicators (KPIs)
-                    for
-                    sales and inventory, allowing stakeholders to make data-driven decisions instantly.</p>
-                <a href="#" class="btn btn-secondary">View on GitHub</a>
-            </div>
-        </div>
-
-        <footer>
-            <div class="social-links footer-social">
-                <a href="https://www.facebook.com/IamChinmoyDeka/" target="_blank" class="social-icon"><i
-                        class="fab fa-facebook-f"></i></a>
-                <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" class="social-icon"><i
-                        class="fab fa-linkedin-in"></i></a>
-            </div>
-            <p>&copy; 2024 Chinmoy Deka. Crafted with passion.</p>
-        </footer>
-        <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

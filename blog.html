@@ -4,71 +4,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | Chinmoy Deka</title>
+    <meta name="description"
+        content="Writing and notes by Chinmoy Deka on digital governance, public systems, and programme delivery.">
+    <title>Writing | Chinmoy Deka</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 </head>
 
 <body>
-    <nav>
-        <ul>
-            <li><a href="index.html#home" class="nav-link">Home</a></li>
-            <li><a href="index.html#about" class="nav-link">About</a></li>
-            <li><a href="index.html#skills" class="nav-link">Skills</a></li>
-            <li><a href="index.html#resume" class="nav-link">Resume</a></li>
-            <li><a href="index.html#projects" class="nav-link">Projects</a></li>
-            <li><a href="blog.html" class="nav-link active">Blog</a></li>
-            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
-
-    <section class="hero" style="min-height: 60vh;">
-        <div class="hero-content">
-            <h1>Insights & Thoughts</h1>
-            <h2>Exploring Data, Tech, and the Future</h2>
-        </div>
-    </section>
-
-    <section class="section">
-        <div class="container">
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-content">
-                        <h3>The Future of Data Analysis</h3>
-                        <p>How AI is transforming the landscape of data science and what it means for analysts.</p>
-                        <a href="#" class="btn-text">Read More &rarr;</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-content">
-                        <h3>Visualizing Complex Systems</h3>
-                        <p>Techniques for making sense of large-scale datasets through effective visualization.</p>
-                        <a href="#" class="btn-text">Read More &rarr;</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-content">
-                        <h3>Building Resilient Models</h3>
-                        <p>Best practices for creating machine learning models that stand the test of time.</p>
-                        <a href="#" class="btn-text">Read More &rarr;</a>
-                    </div>
-                </article>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">Chinmoy Deka</a>
+            <div class="nav-right">
+                <nav aria-label="Primary">
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                        <li><a href="index.html#education" class="nav-link">Education</a></li>
+                        <li><a href="blog.html" class="nav-link active">Writing</a></li>
+                        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+                        <span id="theme-icon">&#9790;</span>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span>&#9776;</span>
+                    </button>
+                </div>
             </div>
         </div>
-    </section>
+    </header>
 
-    <footer>
-        <div class="social-links footer-social">
-            <a href="https://www.facebook.com/IamChinmoyDeka/" target="_blank" class="social-icon"><i
-                    class="fab fa-facebook-f"></i></a>
-            <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" class="social-icon"><i
-                    class="fab fa-linkedin-in"></i></a>
+    <main>
+        <section class="hero" style="padding: 4rem 0 3rem;">
+            <div class="container">
+                <p class="eyebrow">Notes &amp; Perspectives</p>
+                <h1>Writing</h1>
+                <p class="hero-lead" style="margin-bottom: 0;">
+                    Field notes on digital public infrastructure, business process re-engineering, and programme
+                    delivery.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="writing-list">
+                    <article class="writing-item">
+                        <div class="writing-date">Digital Governance</div>
+                        <div>
+                            <h2>Why Process Re-engineering Comes Before Software in State Portals</h2>
+                            <p>
+                                Digitizing an unexamined paper workflow only speeds up friction. Mapping as-is and to-be
+                                processes with departmental stakeholders is what makes single-window platforms work.
+                            </p>
+                            <button class="read-toggle" type="button" aria-expanded="false">Read note &darr;</button>
+                            <div class="writing-body">
+                                <p>
+                                    When building state-level portals or MIS-cum-Single Window platforms, the hardest
+                                    part is rarely the technology stack. It is aligning service rules, approval
+                                    hierarchies, and accountability across departments before writing a single line of
+                                    SRS or FRD.
+                                </p>
+                                <p>
+                                    Clear requirement discovery, early UAT with district-level operators, and simple
+                                    KPIs ensure that systems are actually adopted after Go-Live rather than bypassed.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="writing-item">
+                        <div class="writing-date">Public Policy</div>
+                        <div>
+                            <h2>Data-Driven Monitoring at the District Level</h2>
+                            <p>
+                                Lessons from coordinating Aspirational District indicators and managing dispersed
+                                field teams across multiple districts.
+                            </p>
+                            <button class="read-toggle" type="button" aria-expanded="false">Read note &darr;</button>
+                            <div class="writing-body">
+                                <p>
+                                    Policy targets often fail in the last mile not from lack of intent, but from
+                                    delayed feedback loops. Structured field assessments, simple reporting cadences, and
+                                    regular reviews with district leadership turn raw indicators into actionable
+                                    interventions.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="writing-item">
+                        <div class="writing-date">MSMEs &amp; Sustainability</div>
+                        <div>
+                            <h2>Making ESG Compliance Practical for Indian MSMEs</h2>
+                            <p>
+                                Small and medium enterprises need lightweight, structured compliance frameworks rather
+                                than enterprise-grade bureaucracy.
+                            </p>
+                            <button class="read-toggle" type="button" aria-expanded="false">Read note &darr;</button>
+                            <div class="writing-body">
+                                <p>
+                                    As supply chains tighten sustainability standards, MSMEs face rising reporting
+                                    demands without dedicated compliance teams. Standardizing data collection and
+                                    automating routine checks can lower the barrier to credible ESG reporting.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span>&copy; 2026 Chinmoy Deka</span>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/beingdeka/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://www.facebook.com/IamChinmoyDeka/" target="_blank" rel="noopener">Facebook</a>
+                </div>
+            </div>
         </div>
-        <p>&copy; 2024 Chinmoy Deka. Crafted with passion.</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 
