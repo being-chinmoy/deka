@@ -97,4 +97,44 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.innerHTML = isOpen ? 'Close note &uarr;' : 'Read note &darr;';
         });
     });
+
+    // Expandable report sections on project pages
+    const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+    accordionTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+            const item = trigger.closest('.accordion-item');
+            if (!item) return;
+            const isOpen = item.classList.toggle('open');
+            trigger.setAttribute('aria-expanded', String(isOpen));
+            const icon = trigger.querySelector('.accordion-icon');
+            if (icon) icon.textContent = isOpen ? '−' : '+';
+        });
+    });
+
+    const expandAllBtn = document.getElementById('expand-all-btn');
+    const collapseAllBtn = document.getElementById('collapse-all-btn');
+
+    if (expandAllBtn) {
+        expandAllBtn.addEventListener('click', () => {
+            document.querySelectorAll('.accordion-item').forEach(item => {
+                item.classList.add('open');
+                const trigger = item.querySelector('.accordion-trigger');
+                const icon = item.querySelector('.accordion-icon');
+                if (trigger) trigger.setAttribute('aria-expanded', 'true');
+                if (icon) icon.textContent = '−';
+            });
+        });
+    }
+
+    if (collapseAllBtn) {
+        collapseAllBtn.addEventListener('click', () => {
+            document.querySelectorAll('.accordion-item').forEach(item => {
+                item.classList.remove('open');
+                const trigger = item.querySelector('.accordion-trigger');
+                const icon = item.querySelector('.accordion-icon');
+                if (trigger) trigger.setAttribute('aria-expanded', 'false');
+                if (icon) icon.textContent = '+';
+            });
+        });
+    }
 });

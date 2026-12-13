@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-report-theme="esg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AI-Enabled ESG Compliance and Reporting Framework for Indian MSMEs — PGPMCI Capstone Project at IIM Visakhapatnam.">
+    <title>AI-Enabled ESG Framework for Indian MSMEs | Chinmoy Deka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">Chinmoy Deka</a>
+            <div class="nav-right">
+                <nav aria-label="Primary">
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                        <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                        <li><a href="index.html#education" class="nav-link">Education</a></li>
+                        <li><a href="blog.html" class="nav-link">Writing</a></li>
+                        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+                        <span id="theme-icon">&#9790;</span>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span>&#9776;</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="report-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html#projects">&larr; Back to Projects</a>
+                    <span>/</span>
+                    <span>Capstone Report (2026)</span>
+                </div>
+                <span class="report-badge">IIM Visakhapatnam &middot; PGPMCI Capstone</span>
+                <h1>AI-Enabled ESG Compliance and Reporting Framework for Indian MSMEs</h1>
+                <p class="hero-lead" style="margin-bottom: 1.5rem;">
+                    A conceptual and feasibility-oriented framework bridging fragmented MSME operational records and
+                    SEBI&rsquo;s Business Responsibility and Sustainability Reporting (BRSR Core) mandate under low
+                    digital maturity conditions.
+                </p>
+                <div class="hero-actions">
+                    <a href="PGPMCI_Capstone%20Project%20Report_Gr%208.pdf" target="_blank" rel="noopener"
+                        class="btn btn-primary">
+                        View Full Report (PDF) &nearr;
+                    </a>
+                </div>
+
+                <div class="report-meta-grid">
+                    <div class="report-meta-item">
+                        <span>Institution</span>
+                        <strong>IIM Visakhapatnam (PGPMCI)</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Mentor</span>
+                        <strong>Prof. Amit Baran Chakrabarti</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Submission</span>
+                        <strong>March 2026</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Authors</span>
+                        <strong>Chinmoy Deka, Abhishek Pal, Ankur Urana, Deepak Sharma, Neesha Kshettry</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights" aria-label="Report Metrics">
+            <div class="container">
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <span class="highlight-value">156 &rarr; 56</span>
+                        <span class="highlight-label">Papers screened to core theoretical corpus (PRISMA)</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">3-Layer</span>
+                        <span class="highlight-label">Zero-friction ingestion to BRSR-aligned output</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">2&times;2 Matrix</span>
+                        <span class="highlight-label">MSME ESG Readiness segmentation &amp; pathways</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">BRSR Core</span>
+                        <span class="highlight-label">Explicit indicator &amp; Human-in-the-Loop mapping</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explore the Report</h2>
+                    <div class="report-controls" style="margin-bottom: 0;">
+                        <button type="button" class="btn btn-secondary" id="expand-all-btn"
+                            style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">Expand all</button>
+                        <button type="button" class="btn btn-secondary" id="collapse-all-btn"
+                            style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">Collapse all</button>
+                    </div>
+                </div>
+
+                <div class="report-accordion">
+                    <!-- 01 -->
+                    <div class="accordion-item open">
+                        <button class="accordion-trigger" type="button" aria-expanded="true">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">01</span>
+                                <span class="accordion-title">Motivation, Problem Statement &amp; Theoretical Grounding</span>
+                            </span>
+                            <span class="accordion-icon">&minus;</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                SEBI&rsquo;s Business Responsibility and Sustainability Reporting (BRSR) mandate requires
+                                top listed enterprises to report on value-chain practices, passing ESG disclosure
+                                expectations downstream to Indian Micro, Small, and Medium Enterprises (MSMEs).
+                            </p>
+                            <h4>The Core Bottleneck: Data Fragmentation</h4>
+                            <p>
+                                MSMEs lack dedicated sustainability personnel, capital, and centralized ERP systems.
+                                ESG-relevant records remain scattered across physical utility bills, handwritten wage
+                                registers, and statutory portals (EPF, ESIC, GST).
+                            </p>
+                            <h4>Technology Acceptance Model (TAM) Grounding</h4>
+                            <p>
+                                Grounded in Davis&rsquo; Technology Acceptance Model (TAM), the framework minimizes
+                                effort at Layer 1 (ingesting existing analog and digital documents with zero new
+                                software) while maximizing perceived usefulness at Layers 2 and 3 via BRSR-aligned,
+                                audit-ready outputs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 02 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">02</span>
+                                <span class="accordion-title">PRISMA Literature Synthesis (156 &rarr; 56 Core Studies)</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                From an initial corpus of 156 peer-reviewed papers (Scopus, Web of Science, Springer,
+                                SEBI/ICSI reports), 96 passed title/abstract screening and 56 core studies formed the
+                                theoretical bedrock across five thematic clusters:
+                            </p>
+                            <figure class="report-figure">
+                                <img src="photos/projects/esg_prisma.png"
+                                    alt="PRISMA-style literature screening flow from 156 to 56 core papers">
+                                <figcaption>Fig. 1 &mdash; PRISMA screening &amp; selection flow (n = 156 &rarr; 96
+                                    &rarr; 56 core studies), extracted from Capstone Report p. 9.</figcaption>
+                            </figure>
+                            <div class="report-table-wrap">
+                                <table class="report-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Thematic Cluster</th>
+                                            <th>Core Focus</th>
+                                            <th>Key Insight</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>1. ESG Adoption Barriers &amp; MSME Readiness</strong></td>
+                                            <td>Socio-economic hurdles, informal processes, financial constraints</td>
+                                            <td>Forcing complex ERPs on informal sectors fails; tools must fit low
+                                                digital maturity.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>2. Regulatory Diffusion &amp; Greenwashing Risks</strong></td>
+                                            <td>Shift to mandatory BRSR/EU Taxonomy, algorithmic opacity</td>
+                                            <td>Human oversight is mandatory to prevent symbolic ESG and greenwashing.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>3. Financial Implications of ESG</strong></td>
+                                            <td>Tobin&rsquo;s Q, ROA/ROE, green credit access</td>
+                                            <td>Verified ESG disclosures unlock sustainable financing for MSMEs.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>4. AI Models &amp; Data Extraction</strong></td>
+                                            <td>OCR, NLP, Knowledge Graphs, LLMs</td>
+                                            <td>Suman et al. (2024) achieved 0.93 precision on unstructured safety
+                                                sheets using BERT &amp; Mask R-CNN.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>5. Digital Platforms &amp; RegTech</strong></td>
+                                            <td>ESG dashboards, mapping tools, MSME workflows</td>
+                                            <td>Targeted tools for informal sectors reduced reporting time by 45%
+                                                (Mardiatmi/Pentahelix, 2023).</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">03</span>
+                                <span class="accordion-title">3-Layer Conceptual Architecture</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <h4>Layer 1: Data Sources (MSME Operational Inputs)</h4>
+                            <ul class="exp-points">
+                                <li>Physical utility bills (electricity, water, fuel receipts).</li>
+                                <li>Payroll data (handwritten or basic Excel registers).</li>
+                                <li>Statutory filings (EPF, ESIC, GST invoices) and compliance/procurement registers.</li>
+                                <li>Zero-friction ingestion: MSMEs upload existing records without deploying new ERP
+                                    software.</li>
+                            </ul>
+                            <h4>Layer 2: AI Processing Layer (The Core Engine)</h4>
+                            <ul class="exp-points">
+                                <li><strong>OCR Extraction:</strong> Digitizes physical bills and registers into
+                                    key-value pairs (e.g., &ldquo;Units Consumed: 450 kWh&rdquo;).</li>
+                                <li><strong>NLP Classification:</strong> Categorizes extracted data into
+                                    Environmental, Social, or Governance buckets.</li>
+                                <li><strong>Rule-Based Mapping &amp; Materiality Filtering:</strong> Maps numbers
+                                    strictly to BRSR Core indicators while filtering out sector-irrelevant metrics.</li>
+                            </ul>
+                            <h4>Layer 3: Reporting &amp; Output Layer</h4>
+                            <ul class="exp-points">
+                                <li><strong>BRSR-Aligned Metrics:</strong> Converts operational units (e.g., kWh to
+                                    Scope 2 GHG emissions).</li>
+                                <li><strong>Sector-Specific Dashboards &amp; Compliance Alerts:</strong> Tracks trends
+                                    and flags missing statutory policies or consumption spikes.</li>
+                                <li><strong>Audit-Ready Summaries:</strong> Exportable JSON/PDF reports with full
+                                    traceability back to Layer 1 source documents and a Human-in-the-Loop approval step.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 04 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">04</span>
+                                <span class="accordion-title">2&times;2 MSME ESG Readiness Matrix</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                Segments MSMEs along <strong>Digital Maturity</strong> (High vs. Low) and <strong>ESG
+                                    Pressure</strong> (High vs. Low value-chain exposure) to tailor implementation
+                                pathways:
+                            </p>
+                            <div class="report-table-wrap">
+                                <table class="report-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Digital Maturity</th>
+                                            <th>High ESG Pressure (Global/Large Value Chains)</th>
+                                            <th>Low ESG Pressure (Domestic, Localized Supply)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>High Digital Maturity</strong><br>(Uses ERPs, Cloud tools)</td>
+                                            <td>
+                                                <strong>Type A: The Seamless Integrator</strong><br>
+                                                <em>Benefits:</em> Automated Scope 3 reporting via APIs.<br>
+                                                <em>Pathway:</em> Bypass Layer 1; plug Layer 2 AI directly into
+                                                existing ERPs for real-time BRSR dashboarding.
+                                            </td>
+                                            <td>
+                                                <strong>Type B: The Proactive Differentiator</strong><br>
+                                                <em>Benefits:</em> Uses voluntary ESG reporting to attract green VC or
+                                                specialized finance.<br>
+                                                <em>Pathway:</em> Adopt Layer 3 dashboards using existing digital
+                                                footprints.
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Low Digital Maturity</strong><br>(Paper-based, Informal)</td>
+                                            <td>
+                                                <strong>Type C: The High-Risk Supplier (Primary Target)</strong><br>
+                                                <em>Benefits:</em> Prevents losing enterprise contracts due to
+                                                non-compliance.<br>
+                                                <em>Pathway:</em> Heavy reliance on Layer 1 mobile OCR uploads of
+                                                physical bills with guided onboarding.
+                                            </td>
+                                            <td>
+                                                <strong>Type D: The Traditional Micro-Enterprise</strong><br>
+                                                <em>Benefits:</em> Outside immediate complex AI reporting scope.<br>
+                                                <em>Pathway:</em> Government capacity building, awareness, and manual
+                                                templates.
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 05 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">05</span>
+                                <span class="accordion-title">Explicit SEBI BRSR Core Alignment</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <h4>Realistically Automatable Indicators (High AI Confidence)</h4>
+                            <ul class="exp-points">
+                                <li><strong>Energy &amp; GHG Emissions (BRSR Principle 6):</strong> OCR extracts
+                                    electricity/fuel units and multiplies by standard grid emission factors for Scope 1
+                                    &amp; 2 emissions.</li>
+                                <li><strong>Water Consumption &amp; Withdrawal:</strong> Extracted directly from
+                                    municipal water bills.</li>
+                                <li><strong>Employee Demographics &amp; Remuneration (BRSR Principle 3):</strong>
+                                    Calculated from payroll registers (median wages, gender diversity ratios, EPF/ESIC
+                                    compliance rates).</li>
+                            </ul>
+                            <h4>Indicators Requiring Human Oversight (Policy-Based)</h4>
+                            <ul class="exp-points">
+                                <li><strong>Grievance Redressal (BRSR Principle 5):</strong> AI checks policy presence,
+                                    but humans verify complaint quality and outcomes.</li>
+                                <li><strong>Anti-Corruption &amp; Ethics Policies (BRSR Principle 1):</strong> Requires
+                                    formal human attestation.</li>
+                                <li><strong>CSR &amp; Community Impacts (BRSR Principle 8):</strong> Qualitative
+                                    narratives require contextual human drafting.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 06 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">06</span>
+                                <span class="accordion-title">Conclusion, Limitations &amp; Future Scope</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                MSME ESG readiness is fundamentally a <strong>data-translation challenge</strong> rather
+                                than a sustainability-awareness problem. By treating AI as an invisible translation
+                                layer over existing operational records, compliance becomes an enabler of green
+                                finance access.
+                            </p>
+                            <p>
+                                <strong>Limitations &amp; Next Steps:</strong> As a conceptual study, physical software
+                                deployment was outside scope. Future work should build an MVP piloted across diverse
+                                MSME clusters (manufacturing, textiles, IT services) to empirically measure reporting
+                                time and error-rate reductions, and explore integration with India&rsquo;s Digital
+                                Public Infrastructure (DPI).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span>&copy; 2026 Chinmoy Deka</span>
+                <div class="footer-links">
+                    <a href="index.html">Portfolio</a>
+                    <a href="project-ev.html">EV Adoption Study &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

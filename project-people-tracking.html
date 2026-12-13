@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-report-theme="vision">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="People Movement Tracking & Retail Store Video Analysis — IEEE Paper and Retail Vision computer vision system at NIT Silchar.">
+    <title>People Movement Tracking | Chinmoy Deka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">Chinmoy Deka</a>
+            <div class="nav-right">
+                <nav aria-label="Primary">
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                        <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                        <li><a href="index.html#education" class="nav-link">Education</a></li>
+                        <li><a href="blog.html" class="nav-link">Writing</a></li>
+                        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-actions">
+                    <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+                        <span id="theme-icon">&#9790;</span>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                        <span>&#9776;</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="report-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html#projects">&larr; Back to Projects</a>
+                    <span>/</span>
+                    <span>IEEE Technical Paper &amp; System (2016)</span>
+                </div>
+                <span class="report-badge">NIT Silchar &middot; CSE Computer Vision</span>
+                <h1>People Movement Tracking &amp; Retail Store Video Analysis</h1>
+                <p class="hero-lead" style="margin-bottom: 1.5rem;">
+                    Transforming standard retail CCTV footage into an automated behavioral analytics and security
+                    system (<em>Retail Vision</em>) using OpenCV differential imaging, real-time heatmaps, directional
+                    people counting, Haar cascades, and SVM gender classification.
+                </p>
+                <div class="hero-actions">
+                    <a href="IEEE_Journal%20(1).pdf" target="_blank" rel="noopener" class="btn btn-primary">
+                        View IEEE Paper (PDF) &nearr;
+                    </a>
+                    <a href="People-Movement-Tracker-2.pptx" target="_blank" rel="noopener" class="btn btn-secondary">
+                        Presentation Deck (PPTX) &nearr;
+                    </a>
+                </div>
+
+                <div class="report-meta-grid">
+                    <div class="report-meta-item">
+                        <span>Institution</span>
+                        <strong>NIT Silchar (Dept. of CSE)</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Faculty Guide</span>
+                        <strong>Asst. Prof. Bishwanath Dey</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Timeline</span>
+                        <strong>Aug &ndash; Nov 2016</strong>
+                    </div>
+                    <div class="report-meta-item">
+                        <span>Team</span>
+                        <strong>Chinmoy Deka, Aklank Jain, Piyush Sarawagi, Himanshu Gupta, Pranjal Pratim Gogoi</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights" aria-label="Technical Highlights">
+            <div class="container">
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <span class="highlight-value">OpenCV</span>
+                        <span class="highlight-label">Differential imaging, contours &amp; ground heatmaps</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">Bi-Directional</span>
+                        <span class="highlight-label">Dual-line centroid tracking for entry/exit counts</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">Haar + SVM</span>
+                        <span class="highlight-label">Face detection &amp; 60% gender classification accuracy</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-value">Wi-Fi MAC</span>
+                        <span class="highlight-label">Packet sniffing for unique vs. repeat visitor tagging</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explore the System &amp; Paper</h2>
+                    <div class="report-controls" style="margin-bottom: 0;">
+                        <button type="button" class="btn btn-secondary" id="expand-all-btn"
+                            style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">Expand all</button>
+                        <button type="button" class="btn btn-secondary" id="collapse-all-btn"
+                            style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">Collapse all</button>
+                    </div>
+                </div>
+
+                <div class="report-accordion">
+                    <!-- 01 -->
+                    <div class="accordion-item open">
+                        <button class="accordion-trigger" type="button" aria-expanded="true">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">01</span>
+                                <span class="accordion-title">Abstract &amp; Motivation</span>
+                            </span>
+                            <span class="accordion-icon">&minus;</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                Retail stores install fixed CCTV cameras primarily for post-incident security, leaving
+                                valuable foot-traffic and spatial-utilization insights untapped. Manual video review is
+                                prohibitively time-consuming, while RFID shopping-cart systems require costly hardware.
+                            </p>
+                            <p>
+                                Our system leverages existing CCTV feeds to track customer entry/exit counts, visualize
+                                high-traffic zones via ground heatmaps, classify visitor gender, detect unique vs.
+                                repeat visitors, and trigger automated late-night security alerts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 02 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">02</span>
+                                <span class="accordion-title">Motion Detection &amp; Ground Heatmap Generation</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <h4>Absolute Differential Imaging</h4>
+                            <ul class="exp-points">
+                                <li>Compares current and reference background frames in grayscale to produce a
+                                    <strong>delta frame</strong> isolating moving objects.</li>
+                                <li>Applies binary thresholding, dilation filtering, and contour-area filtering via
+                                    OpenCV (<code>findContours</code> / <code>drawContours</code>) to remove noise.</li>
+                                <li>Logs contour bounding boxes and centroids (height, width, X, Y) into structured
+                                    <code>.csv</code> files.</li>
+                            </ul>
+                            <h4>Floor-Plane Heatmap Plotting</h4>
+                            <ul class="exp-points">
+                                <li>Uses Canny edge detection to isolate the store floor from walls and shelves, mapping
+                                    foot coordinates at <code>(Xc, Yc + height/2)</code>.</li>
+                                <li>Renders movement density as a color spectrum transitioning from <strong>blue</strong>
+                                    (low traffic) to <strong>yellow</strong> (moderate) to <strong>red</strong>
+                                    (high-congestion zones).</li>
+                            </ul>
+                            <div class="figure-grid">
+                                <figure class="report-figure">
+                                    <img src="photos/projects/retail_image2.png"
+                                        alt="Bidirectional Customer Counter and Delta Frame Output">
+                                    <figcaption>Fig. 1 &mdash; Customer Counter with dual virtual lines &amp; delta
+                                        mask (People Going Above = 4, Below = 6).</figcaption>
+                                </figure>
+                                <figure class="report-figure">
+                                    <img src="photos/projects/retail_image3.png"
+                                        alt="Movement Tracker and Ground Heatmap Visualization">
+                                    <figcaption>Fig. 2 &mdash; Movement Tracker &amp; spatial heatmap overlay on store
+                                        footage.</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">03</span>
+                                <span class="accordion-title">Directional People Counter, Haar &amp; SVM Pipeline</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <h4>Nearest-Centroid Directional Counting</h4>
+                            <p>
+                                Two parallel virtual lines (vertical or horizontal) are placed across store entryways.
+                                By tracking each contour&rsquo;s nearest centroid across frames, the system determines
+                                crossing direction (left-to-right / right-to-left or up/down) to separate entries from
+                                exits.
+                            </p>
+                            <h4>Face Detection &amp; Gender Classification</h4>
+                            <ul class="exp-points">
+                                <li><strong>Viola-Jones Haar Cascade:</strong> Detects frontal faces in the video
+                                    stream and passes cropped regions to the classifier.</li>
+                                <li><strong>SVM Gender Classifier:</strong> Supervised Support Vector Machine trained on
+                                    mean/std-normalized ImageNet datasets, achieving <strong>60% gender
+                                        identification accuracy</strong> on live CCTV footage.</li>
+                            </ul>
+                            <div class="figure-grid">
+                                <figure class="report-figure">
+                                    <img src="photos/projects/retail_image4.png"
+                                        alt="Haar Cascade Person Identifier Contour">
+                                    <figcaption>Fig. 3 &mdash; Person identification &amp; bounding contour via Haar
+                                        classifier.</figcaption>
+                                </figure>
+                                <figure class="report-figure">
+                                    <img src="photos/projects/retail_image5.png"
+                                        alt="Gender Identification and Left/Right Customer Counter">
+                                    <figcaption>Fig. 4 &mdash; SVM gender classification (Male, 97.45% confidence) &amp;
+                                        left/right counter.</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 04 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">04</span>
+                                <span class="accordion-title">Unique Visitor Tagging, Security &amp; Retail Vision UI</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <ul class="exp-points">
+                                <li><strong>Wi-Fi MAC Packet Sniffing:</strong> Captures probe packets from customer
+                                    smartphones (even when unconnected) to distinguish unique vs. repeat store visitors.</li>
+                                <li><strong>Automated Security Alerts:</strong> Checks face-detection timestamps against
+                                    store hours (e.g., late night) and uses background differentials to flag suspicious
+                                    unattended objects.</li>
+                                <li><strong>Retail Vision Dashboard:</strong> Lightweight interface displaying real-time
+                                    counts, heatmaps, and visitor profiles for authorized store managers.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 05 -->
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button" aria-expanded="false">
+                            <span class="accordion-title-wrap">
+                                <span class="accordion-num">05</span>
+                                <span class="accordion-title">Limitations &amp; Future Extensions</span>
+                            </span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>
+                                Tested across multiple durations and times of day, the prototype assumes stable indoor
+                                lighting; outdoor sunlight fluctuations and large pets can trigger false motion
+                                contours.
+                            </p>
+                            <p>
+                                <strong>Future Scope:</strong> Dwell-time measurement per aisle, walking-speed analysis,
+                                shelf-interaction theft detection, and multi-camera path prediction.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span>&copy; 2026 Chinmoy Deka</span>
+                <div class="footer-links">
+                    <a href="project-ev.html">&larr; EV Adoption Study</a>
+                    <a href="index.html">Portfolio &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
