@@ -137,4 +137,49 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Tap-to-enlarge lightbox for report figures & graphs
+    const figures = document.querySelectorAll('.report-figure img');
+    if (figures.length > 0) {
+        const lightbox = document.createElement('div');
+        lightbox.className = 'figure-lightbox';
+        lightbox.setAttribute('role', 'dialog');
+        lightbox.setAttribute('aria-modal', 'true');
+        lightbox.innerHTML = `
+            <button type="button" class="figure-lightbox-close" aria-label="Close figure">&times;</button>
+            <img src="" alt="">
+            <div class="figure-lightbox-caption"></div>
+        `;
+        document.body.appendChild(lightbox);
+
+        const lbImg = lightbox.querySelector('img');
+        const lbCaption = lightbox.querySelector('.figure-lightbox-caption');
+        const lbClose = lightbox.querySelector('.figure-lightbox-close');
+
+        const closeLightbox = () => {
+            lightbox.classList.remove('open');
+            document.body.style.overflow = '';
+        };
+
+        figures.forEach(img => {
+            img.addEventListener('click', () => {
+                lbImg.src = img.src;
+                lbImg.alt = img.alt;
+                const cap = img.closest('.report-figure')?.querySelector('figcaption');
+                lbCaption.textContent = cap ? cap.textContent : img.alt;
+                lightbox.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        lbClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+                closeLightbox();
+            }
+        });
+    }
 });
