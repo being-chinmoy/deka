@@ -11,7 +11,8 @@
     --accent: #1e3a8a;
     --accent-subtle: rgba(30, 58, 138, 0.08);
     --nav-bg: rgba(250, 249, 246, 0.85);
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     --radius: 8px;
     --max-width: 960px;
@@ -49,9 +50,27 @@ body {
     font-family: var(--font-sans);
     background-color: var(--bg);
     color: var(--text-primary);
-    line-height: 1.65;
+    line-height: 1.72;
     font-size: 16px;
+    font-optical-sizing: auto;
     transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Justified editorial prose for comfortable reading */
+.hero-lead,
+.exp-points li,
+.card p,
+.card-points li,
+.competency-group p,
+.contact-box p,
+.writing-item p,
+.writing-body p,
+.accordion-panel p,
+.report-table td {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 
 a {
@@ -204,10 +223,11 @@ img {
 }
 
 .hero h1 {
-    font-size: clamp(2.25rem, 4.5vw, 3.25rem);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1.1;
+    font-family: var(--font-serif);
+    font-size: clamp(2.4rem, 4.8vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
     margin: 0 0 1.25rem;
     color: var(--text-primary);
 }
@@ -337,9 +357,10 @@ img {
 }
 
 .section-title {
-    font-size: 1.5rem;
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
     font-weight: 600;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.02em;
     margin: 0;
     color: var(--text-primary);
 }
@@ -837,9 +858,10 @@ img {
 }
 
 .report-hero h1 {
-    font-size: clamp(1.85rem, 4vw, 2.75rem);
-    font-weight: 700;
-    letter-spacing: -0.03em;
+    font-family: var(--font-serif);
+    font-size: clamp(1.95rem, 4.2vw, 2.9rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
     line-height: 1.15;
     margin: 0 0 1rem;
 }
